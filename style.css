@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ffd6e8, #ffffff);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Card */
+.card {
+  background: white;
+  width: 90%;
+  max-width: 400px;
+  padding: 32px 24px;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  color: #ff4f81;
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 17px;
+  color: #444;
+}
+
+.message {
+  margin-top: 15px;
+  line-height: 1.5;
+}
+
+/* Buttons */
+.buttons {
+  position: relative;
+  height: 120px;
+  margin-top: 30px;
+}
+
+button {
+  position: absolute;
+  padding: 12px 26px;
+  font-size: 18px;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+#yesBtn {
+  background: #ff4f81;
+  color: white;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 10px;
+}
+
+#yesBtn:active {
+  transform: translateX(-50%) scale(0.95);
+}
+
+#noBtn {
+  background: #eee;
+  color: #555;
+  right: 20px;
+  bottom: 10px;
+  transition: left 0.25s ease, top 0.25s ease;
+}
+
+/* Result */
+#result img {
+  width: 100%;
+  border-radius: 16px;
+  margin-top: 18px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Floating hearts */
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 18px;
+  opacity: 0.8;
+  animation: floatUp linear forwards;
+  z-index: 1;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
